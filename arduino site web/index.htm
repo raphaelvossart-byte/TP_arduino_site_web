@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>CIEL - Option B</title>
+        
+        <style type="text/css">
+    /* Généralement pour le corps */
+    body {
+        font-family: 'Arial', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #0f0f0f; /* Fond très sombre, presque noir */
+        color: #ddd; /* Texte clair sur fond sombre */
+        overflow-x: hidden;
+        animation: fadeIn 2s ease-out;
+    }
+
+    /* Titre principal */
+    h1 {
+        font-family: 'Arial', sans-serif;
+        font-size: 32pt;
+        color: #fff;
+        text-align: center;
+        padding: 30px 20px;
+        background-color: #1c1c1c; /* Fond sombre avec léger contraste */
+        border-bottom: 5px solid #f42b4e; /* Rouge vif inspiré de Whole Lotta Red */
+        margin: 0;
+        text-shadow: 0 0 10px #f42b4e, 0 0 20px #f42b4e, 0 0 30px #f42b4e;
+        letter-spacing: 1.5px;
+        position: relative;
+        animation: lightning 2s infinite alternate;
+    }
+
+    /* Animation d'éclairs sur le titre */
+    @keyframes lightning {
+        0% {
+            text-shadow: 0 0 15px #f42b4e, 0 0 30px #f42b4e, 0 0 45px #f42b4e;
+        }
+        100% {
+            text-shadow: 0 0 25px #f42b4e, 0 0 50px #f42b4e, 0 0 75px #f42b4e;
+        }
+    }
+
+    /* Texte général */
+    p {
+        font-family: 'Arial', sans-serif;
+        font-size: 18pt;
+        color: #ddd;
+        text-align: center;
+        line-height: 1.6;
+        margin: 20px 0;
+    }
+
+    /* Conteneur de contenu avec ombrages et arrondis */
+    .content {
+        padding: 30px;
+        margin: 50px auto;
+        max-width: 850px;
+        background-color: #111; /* Fond encore plus sombre pour le contenu */
+        border-radius: 15px;
+        box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.6);
+        transform: scale(1);
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .content:hover {
+        transform: scale(1.02);
+    }
+
+    /* Animation fluide pour la boîte de contenu */
+    @keyframes animateBox {
+        0% {
+            transform: scale(1);
+            box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.6);
+        }
+        100% {
+            transform: scale(1.02);
+            box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.8);
+        }
+    }
+
+    /* Liens avec effet de survol */
+    a {
+        color: #f42b4e; /* Rouge néon vif */
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s;
+    }
+
+    a:hover {
+        color: #fff; /* Couleur claire sur survol */
+        text-decoration: underline;
+    }
+
+    /* Animation pour la page */
+    @keyframes fadeIn {
+        0% {
+            opacity: 0;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+
+    /* Ajouter un effet de transition de fond */
+    .background-animation {
+        background: linear-gradient(45deg, #f42b4e, #111, #333, #f42b4e); /* Fond avec dégradé dynamique */
+        background-size: 400% 400%;
+        animation: gradientBackground 15s ease infinite;
+    }
+
+    @keyframes gradientBackground {
+        0% {
+            background-position: 0% 50%;
+        }
+        50% {
+            background-position: 100% 50%;
+        }
+        100% {
+            background-position: 0% 50%;
+        }
+    }
+
+    /* Ajout d'une section pour le texte supplémentaire */
+    .extra-text {
+        font-size: 18pt;
+        color: #ddd;
+        text-align: center;
+        margin-top: 30px;
+        line-height: 1.6;
+    }
+
+    /* Style du bouton */
+    .btn {
+        display: inline-block;
+        padding: 15px 30px;
+        background-color: #f42b4e; /* Rouge néon vif */
+        color: #222;
+        text-transform: uppercase;
+        font-weight: bold;
+        font-size: 16pt;
+        text-align: center;
+        border-radius: 8px;
+        text-decoration: none;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.3), 0 0 20px #f42b4e;
+        transition: all 0.3s ease;
+    }
+
+    /* Effet de survol pour le bouton */
+    .btn:hover {
+        background-color: #fff;
+        color: #f42b4e;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.3), 0 0 30px #f42b4e;
+    }
+</style>
+
+        </head>
+        <body class="background-animation">
+            <h1>CIEL - Cybersécurité Informatique et Réseaux Électronique<br>Option B : Électronique et Réseaux</h1>
+        
+            <div class="content">
+                <p>Bienvenue sur notre site ! Ce projet a été réalisé par <strong>Steven</strong> et <strong>Raphael</strong>, deux passionnés par la cybersécurité et les réseaux.</p>
+        
+                <p>Notre objectif est de vous présenter un aperçu des défis et des technologies modernes utilisées dans le domaine de la cybersécurité. Grâce à ce site, vous pouvez découvrir les bases de la cybersécurité tout en explorant des concepts liés aux réseaux informatiques et à l'électronique.</p>
+        
+                <p>Nous espérons que vous apprécierez votre visite et que ce projet vous inspirera à en apprendre davantage sur ces domaines fascinants et en constante évolution.</p>
+        
+                <p class="extra-text">L'ère numérique nécessite une protection constante de nos données et systèmes. Nous vous invitons à explorer plus en profondeur les bonnes pratiques de sécurité et les technologies utilisées pour garder nos réseaux en sécurité.</p>
+        
+                <!-- Bouton pour rediriger vers un autre site -->
+                <a href="ihm.htm" class="btn">Interagir avec le site</a>
+            </div>
+        </body>
+        </html>

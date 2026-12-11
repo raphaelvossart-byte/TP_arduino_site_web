@@ -1,0 +1,44 @@
+LABCENTER PROTEUS TOOL INFORMATION FILE
+=======================================
+
+In case of difficulty, please e-mail support@labcenter.co.uk
+
+Tool set up for Proteus layout 'PCB boutton poussoir & potentiomètre.pdsprj'.
+CADCAM generated at 14:42:13 on lundi 10 novembre 2025.
+
+File List
+---------
+Bottom Copper           : PCB boutton poussoir & potentiomètre - CADCAM Bottom Copper.GBR
+Mechanical 1            : PCB boutton poussoir & potentiomètre - CADCAM Mechanical 1.GBR
+Drill, Plated, 1-16     : PCB boutton poussoir & potentiomètre - CADCAM Drill TOP-BOT Plated.GBR
+Netlist                 : PCB boutton poussoir & potentiomètre - CADCAM Netlist.IPC
+
+Photoplotter Setup
+------------------
+Format: X2, ASCII, 4.3, metric, absolute, eob=*, LZO
+Notes:  D=Diameter, S=Side, W=Width, H=Height, C=Chamfer, I=Index
+
+D10	CIRCLE  D=1.016mm                                                         DRAW  NonConductor
+D11	CIRCLE  D=3.81mm                                                          FLASH ComponentPad
+D12	CIRCLE  D=3.048mm                                                         FLASH ComponentPad
+D13	CIRCLE  D=2.286mm                                                         FLASH ComponentPad
+D14	CIRCLE  D=4.5mm                                                           FLASH OtherPad,Unknown
+D15	CIRCLE  D=2.54mm                                                          FLASH OtherPad,Unknown
+D16	CIRCLE  D=0.2032mm                                                        DRAW  Profile
+D17	CIRCLE  D=0.2032mm                                                        DRAW  NonConductor
+D18	CIRCLE  D=0.0635mm                                                        DRAW  NonConductor
+D19	CIRCLE  D=1.524mm                                                         FLASH ComponentDrill
+D70	CIRCLE  D=1.016mm                                                         FLASH ComponentDrill
+D71	CIRCLE  D=3.2mm                                                           FLASH OtherDrill,Unknown
+D20	CIRCLE  D=1.143mm                                                         FLASH OtherDrill,Unknown
+
+Layer Stackup
+-------------
+Top Solder Resist        : 0.01mm     Resist
+Top Copper               : 0.018mm    Copper
+Core                     : 1.55mm     FR4
+Bottom Copper            : 0.018mm    Copper
+Bottom Solder Resist     : 0.01mm     Resist
+
+
+[END OF FILE]
